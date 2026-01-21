@@ -25,6 +25,12 @@ def fib(n):
 
 print(fib(5))
 
+a,b = 0,1
+for i in range(10):
+    print(a, end=" ")
+    a,b = b,a+b
+
+
 for i in range(1,6):
     print("* " * i)
 print()

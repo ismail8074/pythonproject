@@ -136,4 +136,51 @@ string = "hello all welcome"
 d = {i : string.count(i) for i in string if i not in "aeiouAEIOU"}
 print(d)
 
+def duplicates(l):
+    res = set()
+    for i in l:
+        if i in res:
+            return i
+        res.add(i)
+    return res
+print(duplicates([1, 2, 3, 4, 3, 5, 4]))
 
+def prime(n):
+    if n <= 1:
+        return False
+    for i in range(2, int(n ** 0.5) + 1):
+        if n % i == 0:
+            return False
+    return True
+
+def list_string(n):
+    return "".join([str(i) for i in n])
+print(list_string([1, 3, 2, 6]))
+
+def factorial(n):
+    if n == 0:
+        return 1
+    return n * factorial(n-1)
+
+print(factorial(5))
+
+def fib(n):
+    a,b = 0,1
+    for i in range(n):
+        a,b = b,a+b
+    return a
+
+print(fib(6))
+
+year = int(input("Enter a year: "))
+if (year % 4 == 0 and year % 100 != 0) or (year % 400 == 0):
+    print("it is a leap year")
+else:
+    print("it is not a leap year")
+
+x = int(5)
+print(x)
+y = 'hello'
+print(y)
+x = "hello"[0]
+print(x)

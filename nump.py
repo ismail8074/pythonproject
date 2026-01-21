@@ -1,6 +1,45 @@
 # numerical python is a core python library used for fast numerical computing it's the foundation for libraries like pandas
 import numpy
+import numpy as np
+from pandas.conftest import join_type
 from numpy.ma.core import ndim
+from pandas.conftest import join_type
+
+# indexing
+# slicing
+# copy
+# view
+# shape
+# reshape
+# iterating
+# join: arr = np.concatenate((arr1, arr2))
+#       arr = np.stack((arr1, arr2), axis = 1)
+#       arr = np.hstack((arr1, arr2)) : join along rows
+#       arr = np.vstack((arr1, arr2)) : join along columns
+#       arr = np.dstack((arr1, arr2)) : join along height
+# split:arr = np.array([1, 2, 3, 4, 5, 6, 7, 8, 9])
+#       newarr = np.array_split(arr,3)
+#       newarr = np.hsplit(arr, 3)
+# search: search an array for certain value and return indexes
+# searchsorted: Find the indexes where the value 7 should be inserted:
+#         x = np.searchsorted(arr, 7)
+#         arr = np.array([1, 2, 3, 4, 5, 4, 4])
+#         x = np.where(arr == 4)
+#         x = np.where(arr%2 == 0)
+#         x = np.where(arr%2 == 1)
+# output: (array([3, 5, 6]),)
+# sort : putting elements in an ordered sequence ==> np.sort(arr)
+# filter: getting some elements out off an existing array and creating new array out of them called filtering
+# random: x = random.randint(100)
+#             = random.rand()
+# x=random.randint(100, size=(5)) = output: [7 52 76 78 15]
+# x = random.randint(100, size=(3, 5))
+# choice: x = random.choice([3, 5, 7, 9]) = 5
+
+
+
+
+
 
 print(numpy.__version__)
 import pandas
